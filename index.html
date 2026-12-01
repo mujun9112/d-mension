@@ -245,11 +245,22 @@
     html{scroll-behavior:auto}
   }
   @media(max-width:400px){.dim-row.has-thumb .nm{font-size:.86em}} /* 좁은 폰에서 긴 이름(FOREVERCOMPANY)과 ↗ 겹침 방지 */
+  .notice{display:block;background:var(--ink);color:var(--paper);text-decoration:none;padding:10px var(--pad);font-size:13px;line-height:1.5;letter-spacing:0}
+  .notice span{display:block}
+  .notice-kr{color:#C9C7BF;font-size:12px;margin-top:2px}
+  .notice:hover .notice-en,.notice:focus-visible .notice-en{color:var(--ember)}
+  .notice:focus-visible{outline:2px solid var(--ember);outline-offset:-2px}
   @media(max-width:400px){.hero-mark{font-size:11vw}} /* 실폭 345~360에서 D-MENSION이 화면 밖으로 넘침 방지(400에서 44px로 이어짐) */
   @media(max-width:370px){.dim-row.has-thumb .nm{font-size:.74em}} /* 실폭 360 이하 FOREVERCOMPANY 넘침 */
 </style>
 </head>
 <body>
+
+<!-- D.10 책 펀딩 배너 · 12/1~12/31, 끝나면 내린다 -->
+<a class="notice" href="https://tumblbug.com/made-in-kpop?utm_source=dmension&amp;utm_medium=site&amp;utm_campaign=book_banner" target="_blank" rel="noopener">
+  <span class="notice-en">My first book (in Korean), on what happens behind the K-pop stage — crowdfunding on Tumblbug until Dec 31 →</span>
+  <span class="notice-kr">첫 책 『11조 원, 48번째 테이크, 3,000원의 밀크티』 텀블벅 펀딩 중 · 12월 31일까지 →</span>
+</a>
 
 <header>
   <div class="wordmark">D<span class="hy">-</span>MENSION</div>
