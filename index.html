@@ -245,6 +245,8 @@
     html{scroll-behavior:auto}
   }
   @media(max-width:400px){.dim-row.has-thumb .nm{font-size:.86em}} /* 좁은 폰에서 긴 이름(FOREVERCOMPANY)과 ↗ 겹침 방지 */
+  @media(max-width:400px){.hero-mark{font-size:11vw}} /* 실폭 345~360에서 D-MENSION이 화면 밖으로 넘침 방지(400에서 44px로 이어짐) */
+  @media(max-width:370px){.dim-row.has-thumb .nm{font-size:.74em}} /* 실폭 360 이하 FOREVERCOMPANY 넘침 */
 </style>
 </head>
 <body>
@@ -342,14 +344,16 @@
     <span class="desc">Your AI chats, finally on the same page. — 내 AI 채팅들이 서로 일을 넘겨받습니다.<span class="meta">여러 AI 채팅이 같이 읽고 쓰는 게시판 · 무료 베타</span></span>
   </a>
 
-  <a class="dim-row reveal" href="https://tenmoji.com" target="_blank" rel="noopener">
+  <a class="dim-row has-thumb reveal" href="https://tenmoji.com" target="_blank" rel="noopener">
     <span class="idx mono">D.18</span>
+    <img class="thumb" src="thumbs/tenmoji.jpg" width="800" height="500" alt="" loading="lazy">
     <span class="name"><span class="tick"></span><span class="nm">TENMOJI<span class="kr">텐모지</span></span></span>
     <span class="desc">One birthday, one sky character. — 생일만 넣으면 내 캐릭터가 나와요. 친구랑 무슨 사이인지도요.<span class="meta">생일 하나로 하늘 캐릭터 16 · 친구 링크로 우리 사이 · 가입 없음 · 운영 중</span></span>
   </a>
 
-  <a class="dim-row reveal" href="https://d15-city.vercel.app/?src=dm" target="_blank" rel="noopener">
+  <a class="dim-row has-thumb reveal" href="https://d15-city.vercel.app/?src=dm" target="_blank" rel="noopener">
     <span class="idx mono">D.15</span>
+    <img class="thumb" src="thumbs/d15.jpg" width="800" height="500" alt="" loading="lazy">
     <span class="name"><span class="tick"></span><span class="nm">MOVE IN<span class="kr">우리 동네 입주해 줘</span></span></span>
     <span class="desc">Your street, built by friends. — 친구가 내 동네에 건물 한 채씩.<span class="meta">실제 골목 지도 · 남긴 한 줄은 2027년 1월 1일 0시에 열려요 · 운영 중</span></span>
   </a>
