@@ -266,10 +266,10 @@
 
   <div class="plans reveal">
     <div class="plan hi">
-      <span class="pn">1기 창립가 · 11월 30일까지</span>
+      <span class="pn founder-only">1기 창립가 · 11월 30일까지</span>
       <span class="price">₩390,000<small>VAT 포함</small></span>
       <span class="was">정가 ₩490,000</span>
-      <p class="paynote">창립가는 11월 30일까지 결제하신 분께 적용합니다.</p>
+      <p class="paynote founder-only">창립가는 11월 30일까지 결제하신 분께 적용합니다.</p>
       <ul>
         <li>12월 14일 개강 · 8주 (연말 1주 휴강)</li>
         <li>정원 15명 · 인원과 관계없이 개강</li>
@@ -326,7 +326,7 @@
     <details><summary>질문은 어떻게 하나요?</summary><p>수강 공간에 글로 남기면 화·금요일에 답합니다. 화상 통화나 실시간 채팅은 없습니다.</p></details>
     <details><summary>좋아하는 실제 아티스트로 과제를 해도 되나요?</summary><p>과제는 가상 그룹 VEILUNE(트랙 A)이나 직접 만든 가상 그룹·솔로(트랙 B)로 합니다. 실존 아티스트는 공개된 결과물을 읽어 보는 정도로만 다룹니다.</p></details>
     <details><summary>결과물을 포트폴리오에 써도 되나요?</summary><p>됩니다. 내가 만든 부분은 내 것입니다. 다만 '가상 그룹 · 개인 프로젝트'라고 밝히고, AI를 썼다면 그것도 적습니다.</p></details>
-    <details><summary>결제는 언제, 어떻게 하나요?</summary><p>이 페이지에서 카드로 바로 결제할 수 있습니다. 창립가 390,000원은 11월 30일까지 결제하신 분께 적용됩니다.</p></details>
+    <details><summary>결제는 언제, 어떻게 하나요?</summary><p>이 페이지에서 카드로 바로 결제할 수 있습니다.<span class="founder-only"> 창립가 390,000원은 11월 30일까지 결제하신 분께 적용됩니다.</span></p></details>
     <details><summary>환불은요?</summary><p>개강 전에는 전액, 수강 기간 1/3이 지나기 전에는 2/3, 1/2이 지나기 전에는 1/2을 돌려드립니다. 자세한 기준은 같은 페이지 「환불·청약철회」에 있습니다.</p></details>
     <details><summary>언제까지 볼 수 있나요?</summary><p>2027년 2월 19일까지입니다.</p></details>
     <details><summary>몇 명이 모여야 개강하나요?</summary><p>인원과 관계없이 12월 14일에 개강합니다. 정원은 15명입니다.</p></details>
@@ -394,6 +394,8 @@
     btns.forEach(function(b){ if (b.dataset.code === "C0") b.hidden = true; });
   } else {
     var pcp = document.getElementById("pick-class-price"); if (pcp) pcp.textContent = "정가 ₩490,000";
+    // 12/2 D.17 요청: 창립가가 끝난 뒤엔 창립가 안내 줄도 숨긴다(새 문장 없음).
+    document.querySelectorAll(".founder-only").forEach(function(e){ e.style.display = "none"; });
   }
   // 테스트 키인 동안은 버튼 옆에 '시험 결제창' 안내를 붙인다(토스 카드사 심사 10/26 요청으로 버튼 공개). 라이브 키로 바꾸면 자동으로 사라진다.
   if (/^test_/.test(CLIENT_KEY)) btns.forEach(function(b){
