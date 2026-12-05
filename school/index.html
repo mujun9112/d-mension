@@ -265,7 +265,7 @@
   </div>
 
   <div class="plans reveal">
-    <div class="plan hi">
+    <div class="plan hi founder-only">
       <span class="pn founder-only">1기 창립가 · 11월 30일까지</span>
       <span class="price">₩390,000<small>VAT 포함</small></span>
       <span class="was">정가 ₩490,000</span>
@@ -394,7 +394,7 @@
     btns.forEach(function(b){ if (b.dataset.code === "C0") b.hidden = true; });
   } else {
     var pcp = document.getElementById("pick-class-price"); if (pcp) pcp.textContent = "정가 ₩490,000";
-    // 12/2 D.17 요청: 창립가가 끝난 뒤엔 창립가 안내 줄도 숨긴다(새 문장 없음).
+    // 12/2 D.17 요청: 창립가가 끝난 뒤엔 창립가 카드(통째로)와 안내 줄을 숨긴다(새 문장 없음, D.17 (가)).
     document.querySelectorAll(".founder-only").forEach(function(e){ e.style.display = "none"; });
   }
   // 테스트 키인 동안은 버튼 옆에 '시험 결제창' 안내를 붙인다(토스 카드사 심사 10/26 요청으로 버튼 공개). 라이브 키로 바꾸면 자동으로 사라진다.
