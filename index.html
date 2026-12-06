@@ -147,10 +147,10 @@
     transition:width .35s cubic-bezier(.77,0,.18,1), margin .35s cubic-bezier(.77,0,.18,1);
   }
   .dim-row:hover .name .tick,.dim-row:focus-visible .name .tick,.dim-row.ticked .name .tick{width:26px;margin-right:12px}
-  .dim-row .desc{color:var(--grey);font-size:16px;line-height:1.6}
+  .dim-row .desc{color:var(--grey);font-size:16px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
   .dim-row .desc .meta{
     display:block;margin-top:7px;
-    font-family:'Space Mono',monospace;font-size:11px;
+    font-family:'Archivo',system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:13px;line-height:1.55;
     letter-spacing:0;
     color:var(--grey);
   }
@@ -216,7 +216,7 @@
     display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     padding:26px var(--pad) 34px;color:var(--grey);
   }
-  footer .biz{width:100%;text-transform:none;letter-spacing:0;font-size:11px;line-height:1.8;color:var(--grey)}
+  footer .biz{width:100%;text-transform:none;letter-spacing:0;font-family:'Archivo',system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:12px;line-height:1.8;color:var(--grey)}
   footer .biz a{color:var(--grey)}
   footer .biz a:hover{color:var(--ember)}
 
@@ -234,7 +234,7 @@
     .dim-row.has-thumb .name{font-size:16px;letter-spacing:.01em}
     .dim-row .thumb{width:72px}
     .dim-row .name .kr{font-size:12px;margin-top:2px}
-    .dim-row .desc .meta{font-size:11px;margin-top:6px}
+    .dim-row .desc .meta{font-size:12.5px;margin-top:6px}
     .kr-sub{font-size:14px}
     .dim-group{padding:48px var(--pad) 12px}
   }
