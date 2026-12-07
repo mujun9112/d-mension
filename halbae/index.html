@@ -76,13 +76,16 @@
 
   footer{padding:30px var(--pad) 46px;border-top:1px solid var(--line);color:var(--grey);font-size:13px;line-height:1.7}
   footer .notice{color:var(--ink);font-size:13px}
-  footer .links{margin-top:16px;display:flex;gap:18px;flex-wrap:wrap}
+  footer .links{margin-top:0;display:flex;gap:18px;flex-wrap:wrap}
   footer a{color:var(--grey);text-decoration:none}
   footer a:hover{color:var(--ember)}
 
   @media (max-width:760px){
-    .hero{grid-template-columns:1fr}
-    .hero-img{order:-1;aspect-ratio:1/1;object-position:center 12%}
+    .hero{display:flex;flex-direction:column;gap:0}
+    .hero>div{display:contents}
+    .hero-fig{order:1;margin-top:28px}
+    #signup{order:2;margin-top:8px}
+    .hero-img{aspect-ratio:1/1;object-position:center 12%}
     h1{font-size:clamp(54px,17vw,96px)}
     .mood{grid-template-columns:repeat(2,minmax(0,1fr))}
     .sec-head{flex-direction:column;gap:6px}
@@ -113,20 +116,12 @@
           <label class="f">이메일 · Email
             <input type="email" name="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required maxlength="254">
           </label>
-          <div class="two">
-            <label class="f">받을 곳 · Ship to
-              <select name="region">
-                <option value="kr">한국</option>
-                <option value="intl">해외 · Outside Korea</option>
-              </select>
-            </label>
-            <label class="f">사이즈(선택) · Size
-              <select name="size">
-                <option value="">아직 모름</option>
-                <option>S</option><option>M</option><option>L</option><option>XL</option>
-              </select>
-            </label>
-          </div>
+          <label class="f">받을 곳 · Ship to
+            <select name="region">
+              <option value="kr">한국</option>
+              <option value="intl">해외 · Outside Korea</option>
+            </select>
+          </label>
           <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
           <label class="agree">
             <input type="checkbox" id="wl-agree">
@@ -151,7 +146,7 @@
   <section>
     <div class="sec-head">
       <h2>다섯 벌</h2>
-      <span class="mono">Five looks · 콘셉트 단계 · AI 모델</span>
+      <span class="mono">Five looks · 콘셉트 단계</span>
     </div>
 
     <div class="look">
@@ -198,10 +193,6 @@
     <div class="mood">
       <img src="/halbae/img/13.jpg" width="960" height="1200" loading="lazy" alt="차에 기댄 선글라스 할아버지 모델">
       <img src="/halbae/img/21.jpg" width="960" height="1200" loading="lazy" alt="블레이저에 꽃무늬 바지, 장바구니 카트를 끄는 할머니 모델">
-      <img src="/halbae/img/18.jpg" width="960" height="1200" loading="lazy" alt="수산시장의 앞치마 차림 할아버지 모델">
-      <img src="/halbae/img/22.jpg" width="960" height="1200" loading="lazy" alt="분홍 모자와 바람막이의 할머니 모델">
-      <img src="/halbae/img/19.jpg" width="960" height="1200" loading="lazy" alt="계단 앞의 갈색 정장 할아버지 모델">
-      <img src="/halbae/img/15.jpg" width="960" height="1200" loading="lazy" alt="등산복 차림 할아버지 모델">
       <img src="/halbae/img/17.jpg" width="960" height="1200" loading="lazy" alt="밤의 경비실 앞, 형광 띠를 두른 할아버지 모델">
       <img src="/halbae/img/24.jpg" width="960" height="1200" loading="lazy" alt="플라스틱 의자에 나란히 앉은 할아버지와 할머니 모델">
     </div>
@@ -213,8 +204,6 @@
 </main>
 
 <footer>
-  <p class="notice">AI 생성 모델 · 콘셉트 이미지로 실제 제품과 다를 수 있음</p>
-  <p lang="en">Models are AI-generated. These are concept images; the final garments may differ.</p>
   <div class="links mono">
     <a href="/">← D-MENSION</a>
     <a href="/privacy">Privacy</a>
@@ -278,7 +267,7 @@
       email: email,
       consent_marketing: true,
       region: form.region.value === "intl" ? "intl" : "kr",
-      size_pref: form.size.value || null,
+      size_pref: null,
       utm_source: s.utm_source || null, utm_medium: s.utm_medium || null,
       utm_campaign: s.utm_campaign || null, utm_content: s.utm_content || null,
       referrer: sstore("dm_halbae_ref") || null,

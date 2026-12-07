@@ -99,6 +99,9 @@
   .faq details{border-bottom:1px solid var(--line)}
   .faq details p{padding:0 0 16px;font-size:15px;line-height:1.7;max-width:640px}
   .mailalt{margin-top:6px;font-size:12px;color:var(--grey)}
+  .maillink{margin-top:10px;font-size:13px;color:var(--grey)}
+  .maillink a{color:inherit;text-decoration:none;border-bottom:1px solid var(--ember)}
+  .plan.hi .maillink{color:var(--line)}
   .testnote{font-size:12px;color:var(--grey)}
   .mail{display:inline-block;margin-top:22px;font-family:'Space Mono',monospace;font-size:13px;letter-spacing:.04em;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--ember);padding-bottom:3px}
   .mail:hover{color:var(--ember)}
@@ -213,11 +216,11 @@
         <li>5영업일 안 발송</li>
       </ul>
       <div class="act">
-        <a class="btn" href="mailto:hello@d-mension.co?subject=%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20%EB%A6%AC%EB%B7%B0%20%EC%8B%A0%EC%B2%AD%20(%EA%B8%B0%EB%B3%B8)&body=%EC%9D%B4%EB%A6%84%3A%0A%EC%A7%80%EC%9B%90%20%EC%A7%81%EB%AC%B4%3A%0A%EC%A7%80%EC%9B%90%ED%95%98%EB%A0%A4%EB%8A%94%20%EA%B3%B5%EA%B3%A0%28%EC%84%A0%ED%83%9D%29%3A%20%0A%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20PDF%EB%8A%94%20%EC%B2%A8%EB%B6%80%EB%A1%9C%20%EB%B3%B4%EB%82%B4%20%EC%A3%BC%EC%84%B8%EC%9A%94.">메일로 신청하기</a>
+        <button class="btn pay-btn" type="button" data-code="R1" data-name="포트폴리오 리뷰 · 기본" data-amount="150000">카드로 결제하기</button>
+        <p class="maillink">메일로 먼저 묻고 싶으면 <a href="mailto:hello@d-mension.co?subject=%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20%EB%A6%AC%EB%B7%B0%20%EC%8B%A0%EC%B2%AD%20(%EA%B8%B0%EB%B3%B8)&body=%EC%9D%B4%EB%A6%84%3A%0A%EC%A7%80%EC%9B%90%20%EC%A7%81%EB%AC%B4%3A%0A%EC%A7%80%EC%9B%90%ED%95%98%EB%A0%A4%EB%8A%94%20%EA%B3%B5%EA%B3%A0%28%EC%84%A0%ED%83%9D%29%3A%20%0A%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20PDF%EB%8A%94%20%EC%B2%A8%EB%B6%80%EB%A1%9C%20%EB%B3%B4%EB%82%B4%20%EC%A3%BC%EC%84%B8%EC%9A%94.">hello@d-mension.co</a></p>
         <p class="mailalt">메일 앱이 안 열리면 hello@d-mension.co로 보내 주세요.</p>
         <p class="paynote">카드로 바로 결제하셔도 되고, 메일로 먼저 물어보셔도 됩니다. 리뷰는 결제와 파일이 다 오면 시작합니다.</p>
         <p class="paynote">지원하려는 공고가 있으면 링크나 캡처를 같이 보내 주세요. 없어도 됩니다.</p>
-        <button class="btn ghost pay-btn" type="button" data-code="R1" data-name="포트폴리오 리뷰 · 기본" data-amount="150000">카드로 결제하기</button>
       </div>
     </div>
     <div class="plan hi">
@@ -230,9 +233,9 @@
         <li>후속 질문 2회</li>
       </ul>
       <div class="act">
-        <a class="btn" href="mailto:hello@d-mension.co?subject=%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20%EB%A6%AC%EB%B7%B0%20%EC%8B%A0%EC%B2%AD%20(%EC%9E%AC%EA%B2%80%ED%86%A0%20%ED%8F%AC%ED%95%A8)&body=%EC%9D%B4%EB%A6%84%3A%0A%EC%A7%80%EC%9B%90%20%EC%A7%81%EB%AC%B4%3A%0A%EC%A7%80%EC%9B%90%ED%95%98%EB%A0%A4%EB%8A%94%20%EA%B3%B5%EA%B3%A0%28%EC%84%A0%ED%83%9D%29%3A%20%0A%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20PDF%EC%99%80%20%EC%9E%90%EA%B8%B0%EC%86%8C%EA%B0%9C%201%EC%AA%BD%EC%9D%80%20%EC%B2%A8%EB%B6%80%EB%A1%9C%20%EB%B3%B4%EB%82%B4%20%EC%A3%BC%EC%84%B8%EC%9A%94.">메일로 신청하기</a>
+        <button class="btn pay-btn" type="button" data-code="R2" data-name="포트폴리오 리뷰 · 재검토 포함" data-amount="280000">카드로 결제하기</button>
+        <p class="maillink">메일로 먼저 묻고 싶으면 <a href="mailto:hello@d-mension.co?subject=%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20%EB%A6%AC%EB%B7%B0%20%EC%8B%A0%EC%B2%AD%20(%EC%9E%AC%EA%B2%80%ED%86%A0%20%ED%8F%AC%ED%95%A8)&body=%EC%9D%B4%EB%A6%84%3A%0A%EC%A7%80%EC%9B%90%20%EC%A7%81%EB%AC%B4%3A%0A%EC%A7%80%EC%9B%90%ED%95%98%EB%A0%A4%EB%8A%94%20%EA%B3%B5%EA%B3%A0%28%EC%84%A0%ED%83%9D%29%3A%20%0A%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20PDF%EC%99%80%20%EC%9E%90%EA%B8%B0%EC%86%8C%EA%B0%9C%201%EC%AA%BD%EC%9D%80%20%EC%B2%A8%EB%B6%80%EB%A1%9C%20%EB%B3%B4%EB%82%B4%20%EC%A3%BC%EC%84%B8%EC%9A%94.">hello@d-mension.co</a></p>
         <p class="paynote">지원하려는 공고가 있으면 링크나 캡처를 같이 보내 주세요. 없어도 됩니다.</p>
-        <button class="btn ghost pay-btn" type="button" data-code="R2" data-name="포트폴리오 리뷰 · 재검토 포함" data-amount="280000">카드로 결제하기</button>
       </div>
     </div>
   </div>
@@ -286,7 +289,6 @@
       <span class="pn">정가 · 12월 1일부터</span>
       <span class="price">₩490,000<small>VAT 포함</small></span>
       <ul>
-        <li>구성 동일</li>
         <li>2기는 2027년 3월 예정</li>
       </ul>
       <div class="act">
@@ -315,7 +317,6 @@
     <div><dt>대상</dt><dd>만 19세 이상. 엔터 비주얼·콘텐츠 기획 직무 준비 중이거나 1~3년차</dd></div>
     <div><dt>제공</dt><dd>개강일(12월 14일)에 수강 공간 링크를 이메일로 보냅니다. 수강 기간은 2027년 2월 19일까지. 실물 배송 없음.</dd></div>
     <div><dt>진행</dt><dd>한 주에 약 3~4시간입니다. 영상 10분 안팎(레슨 네 편), 과제 1~3시간. 영상은 월요일에 열리고 과제는 일요일까지입니다. 라이브가 없어 일하면서도 따라올 수 있습니다. 질문은 글로 남기면 화·금요일에 답합니다.</dd></div>
-    <div><dt>개강</dt><dd>인원과 관계없이 12월 14일에 개강합니다. 정원은 15명입니다.</dd></div>
     <div><dt>AI 고지</dt><dd>강의 영상은 AI 보이스 내레이션입니다.</dd></div>
   </dl>
 
@@ -481,7 +482,7 @@
 (function(){try{
   var ev=function(n,d){try{window.va&&window.va("event",d?{name:n,data:d}:{name:n});}catch(_){}};
   document.querySelectorAll('a[href$="review-sample.pdf"]').forEach(function(a){a.addEventListener("click",function(){ev("sample_open");});});
-  document.querySelectorAll('a.btn[href^="mailto:"]').forEach(function(a){a.addEventListener("click",function(){var b=a.parentNode.querySelector(".pay-btn");ev("mail_apply",{code:b?b.getAttribute("data-code"):"?"});});});
+  document.querySelectorAll('a.btn[href^="mailto:"],.maillink a[href^="mailto:"]').forEach(function(a){a.addEventListener("click",function(){var c=a.closest(".act"),b=c&&c.querySelector(".pay-btn");ev("mail_apply",{code:b?b.getAttribute("data-code"):"?"});});});
   var v=document.querySelector(".preview video");if(v){var done=false;v.addEventListener("play",function(){if(!done){done=true;ev("preview_play");}});}
 }catch(e){}})();
 </script>
