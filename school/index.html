@@ -45,6 +45,7 @@
   .kv dd{font-size:15px}
   @media (max-width:560px){.kv div{grid-template-columns:1fr;gap:4px}}
   .plans{margin-top:30px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;max-width:820px}
+  .plans.one{margin-top:16px;max-width:402px}
   .plan{border:1px solid var(--ink);padding:22px 22px 20px;display:flex;flex-direction:column;gap:10px}
   .plan.hi{background:var(--ink);color:var(--paper)}
   .plan .pn{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--grey)}
@@ -240,6 +241,25 @@
     </div>
   </div>
 
+  <div class="plans one reveal">
+    <div class="plan">
+      <span class="pn">서류 첨삭</span>
+      <span class="price">₩50,000<small>VAT 포함</small></span>
+      <p class="paynote">엔터 회사에 내는 이력서와 자기소개서를, 비주얼·콘텐츠 기획 현장에서 보는 순서로 짚어 드립니다.</p>
+      <ul>
+        <li>이력서 1장 + 자기소개서 3문항까지</li>
+        <li>서면으로 5영업일 안에</li>
+      </ul>
+      <div class="act">
+        <button class="btn pay-btn" type="button" data-code="D1" data-name="서류 첨삭" data-amount="50000">카드로 결제하기</button>
+        <p class="maillink">메일로 먼저 묻고 싶으면 <a href="mailto:hello@d-mension.co?subject=%EC%84%9C%EB%A5%98%20%EC%B2%A8%EC%82%AD%20%EC%8B%A0%EC%B2%AD&body=%EC%9D%B4%EB%A6%84%3A%0A%EC%A7%80%EC%9B%90%20%EC%A7%81%EB%AC%B4%3A%0A%EC%A7%80%EC%9B%90%ED%95%98%EB%A0%A4%EB%8A%94%20%EA%B3%B5%EA%B3%A0%28%EC%84%A0%ED%83%9D%29%3A%20%0A%EC%9D%B4%EB%A0%A5%EC%84%9C%EC%99%80%20%EC%9E%90%EA%B8%B0%EC%86%8C%EA%B0%9C%EC%84%9C%EB%8A%94%20%EC%B2%A8%EB%B6%80%EB%A1%9C%20%EB%B3%B4%EB%82%B4%20%EC%A3%BC%EC%84%B8%EC%9A%94.">hello@d-mension.co</a></p>
+        <p class="mailalt">메일 앱이 안 열리면 hello@d-mension.co로 보내 주세요.</p>
+        <p class="paynote">카드로 바로 결제하셔도 되고, 메일로 먼저 물어보셔도 됩니다. 첨삭은 결제와 파일이 다 오면 시작합니다.</p>
+        <p class="paynote">지원하려는 공고가 있으면 링크나 캡처를 같이 보내 주세요. 없어도 됩니다.</p>
+      </div>
+    </div>
+  </div>
+
   <dl class="kv reveal">
     <div><dt>대상</dt><dd>엔터 비주얼 크리에이티브·디자인, 콘텐츠 기획 직무를 준비 중이거나 1~3년차인 만 19세 이상</dd></div>
     <div><dt>진행</dt><dd>신청·결제 → 접수 메일(도착 예정일 안내) → 5영업일 안에 PDF 리뷰서 메일 발송. 주 3건까지 받고, 차면 다음 주로 안내합니다.</dd></div>
@@ -302,7 +322,7 @@
   <div class="weeks reveal">
     <div class="wh"><span>주</span><p>주제</p><em>그 주에 내는 것</em></div>
     <div><span>1주</span><p>엔터 비주얼은 무엇을 만드나</p><em>내 포트폴리오 첫 장 다시 쓰기</em></div>
-    <div><span>2주</span><p>컨셉 읽기</p><em>컨셉 한 장(키워드 넷 · 한 문장)</em></div>
+    <div><span>2주</span><p>컨셉 읽기</p><em>컨셉 한 장(키워드 셋~다섯 · 한 문장)</em></div>
     <div><span>3주</span><p>레퍼런스</p><em>무드보드 두 장 + 레퍼런스 여섯(라벨·출처)</em></div>
     <div><span>4주</span><p>한 컨셉을 한 세트로</p><em>커버 세 방향 + 펼침 계획 — 중간 리뷰</em></div>
     <div><span>5주</span><p>만드는 사람에게 넘기기 — 브리프(요청서)·샷리스트</p><em>12컷 샷리스트 + 스타일링 가이드</em></div>

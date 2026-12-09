@@ -7,6 +7,7 @@ const PRODUCTS = {
   R2: { name: '포트폴리오 리뷰 · 재검토 포함', amount: 280000 },
   C1: { name: '8주 클래스 1기 · 창립가', amount: 390000, until: '2026-11-30T14:59:59Z' }, // 창립가 11/30 23:59 KST까지(11/8 연장, 페이지 버튼과 같은 기한)
   C0: { name: '8주 클래스 1기 · 정가', amount: 490000 },
+  D1: { name: '서류 첨삭', amount: 50000 }, // 12/9 D.17 요청(₩50,000 VAT 포함)
 };
 
 module.exports = async (req, res) => {
