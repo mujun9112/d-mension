@@ -110,7 +110,7 @@
       <p class="lede-en" lang="en">Halbae is Korean for grandpa. The best-dressed person on the street was somebody's grandfather or grandmother. We're making those clothes for people half their age.</p>
 
       <div id="signup">
-        <p class="status">1차가 열리면 메일로 한 번 알려 드립니다.<span class="en" lang="en">One email when the first run opens. That's it.</span></p>
+        <p class="status">1차는 소량 · 목표 가격대 12만~19만 원대(샘플 전이라 바뀔 수 있음) · 열리는 날 메일 한 통<span class="en" lang="en">First run is small · target price ₩120,000–190,000 (before samples, may change) · one email when it opens</span></p>
 
         <form id="wl" novalidate>
           <label class="f">이메일 · Email
@@ -122,13 +122,23 @@
               <option value="intl">해외 · Outside Korea</option>
             </select>
           </label>
+          <label class="f">갖고 싶은 룩 (선택) · The look you want (optional)
+            <select name="look">
+              <option value="">—</option>
+              <option value="낚시 조끼 · 통 넓은 바지 · 형광 토시">낚시 조끼 · 통 넓은 바지 · 형광 토시</option>
+              <option value="셔츠 재킷 · 체크 장바구니">셔츠 재킷 · 체크 장바구니</option>
+              <option value="누빔 조끼 · 헌팅캡">누빔 조끼 · 헌팅캡</option>
+              <option value="누빔 재킷 · 줄 바지 · 선캡">누빔 재킷 · 줄 바지 · 선캡</option>
+              <option value="몸빼 원단 바지 · 블랙 블레이저">몸빼 원단 바지 · 블랙 블레이저</option>
+            </select>
+          </label>
           <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
           <label class="agree">
             <input type="checkbox" id="wl-agree">
             <span>1차 오픈 알림 메일(광고성 정보)을 받겠습니다. 메일 아래에서 언제든 해지할 수 있습니다. <a href="/privacy" target="_blank" rel="noopener">개인정보처리방침</a>
               <span class="en" lang="en">I agree to get the launch email. <a href="/privacy#en" target="_blank" rel="noopener">Privacy</a></span></span>
           </label>
-          <button class="go" type="submit">알림 받기 · Notify me</button>
+          <button class="go" type="submit">1차 명단에 넣기 · Join the first run</button>
           <p class="msg" id="wl-msg" role="status" aria-live="polite"></p>
         </form>
 
@@ -199,7 +209,7 @@
   </section>
 
   <section class="cta">
-    <a href="#signup">1차 오픈 알림 받기 · Notify me</a>
+    <a href="#signup">1차 명단에 넣기 · Join the first run</a>
   </section>
 </main>
 
@@ -268,6 +278,7 @@
       consent_marketing: true,
       region: form.region.value === "intl" ? "intl" : "kr",
       size_pref: null,
+      look: form.look.value || null,
       utm_source: s.utm_source || null, utm_medium: s.utm_medium || null,
       utm_campaign: s.utm_campaign || null, utm_content: s.utm_content || null,
       referrer: sstore("dm_halbae_ref") || null,
